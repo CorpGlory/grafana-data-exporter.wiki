@@ -1,5 +1,5 @@
 # Linux
-1. `cd <installation_dir>
+1. `cd <installation_dir>`
 2. Create config file `api-keys.json` (see [example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/api-keys-example.json))
 3. `npm start`
 
