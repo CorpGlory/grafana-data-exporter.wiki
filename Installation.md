@@ -8,7 +8,6 @@ git clone https://github.com/CorpGlory/grafana-data-exporter.git
 cd grafana-data-exporter
 npm install
 npm run build
-npm start
 ```
 
 # Docker
