@@ -1,5 +1,3 @@
-Welcome to the grafana-data-exporter wiki!
-
 # Getting started
 
 * Install
