@@ -1,7 +1,6 @@
 ### Installation
-* [Linux](https://github.com/hastic/hastic-server/wiki/Installation-from-source)
-* [Docker](https://github.com/hastic/hastic-server/wiki/Docker)
+* [Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-from-source)
+* [Docker](https://github.com/CorpGlory/grafana-data-exporter/wiki/Docker)
 
 ### Development
-* [Installation from source](https://github.com/hastic/hastic-server/wiki/Installation-from-source)
-* [Change Log](https://github.com/hastic/hastic-server/wiki/Changelog)
+* [Change Log](https://github.com/CorpGlory/grafana-data-exporter/wiki/Changelog)
