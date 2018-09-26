@@ -1,6 +1,6 @@
 # Linux
 Currently it is only possible to run the exporter on `8000` port (will be fixed in https://github.com/CorpGlory/grafana-data-exporter/issues/14)
-1. `cd <installation_dir>`
+1. `cd grafana-data-exporter`
 2. Create config file `api-keys.json` (see [example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/api-keys-example.json))
 3. `npm start`
 
