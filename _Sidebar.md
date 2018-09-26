@@ -1,3 +1,5 @@
+[Getting Started](https://github.com/CorpGlory/grafana-data-exporter/wiki)
+
 ### Installation
 * [Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-from-source-in-Linux)
 * [Docker](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-from-source-in-Docker)
