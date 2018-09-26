@@ -7,7 +7,7 @@ Currently it is only possible to run the exporter on `8000` port (will be fixed 
 2. Create config file `api-keys.json` and input your Grafana API key like in this [example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/api-keys-example.json).
 3. `npm start`
 
-To check server status visit http://localhost:8000
+You can check server status by visiting port 8000 in browser (e.g. http://localhost:8000).
 
 # Docker
 
