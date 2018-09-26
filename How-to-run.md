@@ -2,7 +2,7 @@
 Currently it is only possible to run the exporter on `8000` port (will be fixed in https://github.com/CorpGlory/grafana-data-exporter/issues/14)
 1. `cd grafana-data-exporter`
 
-Grafana-data-exporter requires Grafana's API key (http://<your_grafana_url>/org/apikeys) to query data from Grafana datasources. API key role requires only Viewer access.
+2. Extract Grafana API key: (http://<your_grafana_url>/org/apikeys). API key role requires only Viewer access.
 
 2. Create config file `api-keys.json` and input your Grafana API key like in this [example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/api-keys-example.json).
 3. `npm start`
