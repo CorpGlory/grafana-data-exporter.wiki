@@ -1,3 +1,6 @@
+Grafana data exporter
+Server for fetching data from Grafana datasources
+
 # Getting started
 
 * Install
