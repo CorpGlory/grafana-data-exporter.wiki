@@ -1,11 +1,11 @@
-Grafana data exporter.<br>
+Grafana data exporter
 Server for fetching data from Grafana datasources
 
 # Getting started
 
 * Install
-  * [Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-from-source-in-Linux)
-  * [Docker](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-from-source-in-Docker)
+  * [Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-in-Linux)
+  * [Docker](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-in-Docker)
 
 * Run
   * [Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/How-to-run-in-Linux)
