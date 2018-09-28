@@ -1,4 +1,4 @@
-Grafana data exporter
+Grafana data exporter.<br>
 Server for fetching data from Grafana datasources
 
 # Getting started
