@@ -13,7 +13,9 @@ Volumes:
 - `docker pull corpglory/grafana-data-exporter`
 
 ## Running
-- Create config file (see [example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/config-example.json))
+- Extract Grafana API key: `http://<your_grafana_url>/org/apikeys`. API key role requires only Viewer access.
+- Input your Grafana API key into `config.json` ([see example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/config-example.json))
+- Create directory for exported files (e.g. `exported`)
 - Example of running Docker image on port `10000` with `config.json` stored at `/home/exporter`:
 ```bash
 docker run -d \
