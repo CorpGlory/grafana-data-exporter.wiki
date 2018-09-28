@@ -1,12 +1,6 @@
-[Getting Started](https://github.com/CorpGlory/grafana-data-exporter/wiki)
-
-### Installation
-* [Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-in-Linux)
-* [Docker](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-in-Docker)
-
-### Running
-* [Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/How-to-run-in-Linux)
-* [Docker](https://github.com/CorpGlory/grafana-data-exporter/wiki/How-to-run-in-Docker)
+### [Getting Started](https://github.com/CorpGlory/grafana-data-exporter/wiki)
+* [Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/Getting-Started-Linux)
+* [Docker](https://github.com/CorpGlory/grafana-data-exporter/wiki/Getting-Started-Docker)
 
 ### Development
 * [Installation from source in Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/Installation-from-source-in-Linux)
