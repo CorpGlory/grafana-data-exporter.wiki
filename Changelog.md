@@ -1,3 +1,19 @@
+### [0.3.3] - 2018-28-09
+#### Added
+- Integration with grafana-datasource-kit [#2](https://github.com/CorpGlory/grafana-data-exporter/issues/2)
+  - InfluxDB support
+  - Graphite support
+  - Prometheus support
+- Added task info [#13](https://github.com/CorpGlory/grafana-data-exporter/issues/13)
+- Port to config [#14](https://github.com/CorpGlory/grafana-data-exporter/issues/14)
+
+#### Changed
+- Task-status JSON [#7](https://github.com/CorpGlory/grafana-data-exporter/issues/7)
+
+#### Fixed
+- Check for exported directory [#6](https://github.com/CorpGlory/grafana-data-exporter/issues/6)
+- Progress > 100% [#11](https://github.com/CorpGlory/grafana-data-exporter/issues/11)
+
 ### [0.3.1] - 2018-05-14
 #### Added
 - Show confirmation modal on task delete.
