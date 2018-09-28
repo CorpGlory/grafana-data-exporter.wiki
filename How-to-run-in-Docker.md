@@ -6,9 +6,8 @@ Volumes:
 - `/var/www/exported` (**optional**, directory which contains exported csv files and info about them)
 
 Steps to run:
-1. Download or build docker image
-2. Create config file (see [example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/api-keys-example.json))
-3. Example of running Docker image on port `10000` with `config.json` stored at `/home/exporter`:
+1. Create config file (see [example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/api-keys-example.json))
+2. Example of running Docker image on port `10000` with `config.json` stored at `/home/exporter`:
 ```bash
 docker run -d \
 --restart always \
