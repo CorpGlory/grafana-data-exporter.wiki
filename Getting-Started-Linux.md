@@ -13,4 +13,4 @@ tar -zxvf grafana-data-exporter-0.3.3.tar.gz
 - Set your Grafana API key in `config.json` ([see example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/config-example.json))
 - run `node dist/server`
 
-You can check status by visiting server host and port in browser (e.g. http://localhost:8000).
+You can check the exporter status by visiting server host and port in browser (e.g. http://localhost:8000).
