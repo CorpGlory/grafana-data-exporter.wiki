@@ -1,4 +1,4 @@
-Server for fetching data from Grafana datasources
+Server for fetching data from Grafana datasources.
 
 Use [grafana-data-exporter-panel](https://github.com/CorpGlory/grafana-data-exporter-panel) to export data from your dashboard.
 
