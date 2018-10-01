@@ -1,4 +1,8 @@
-### [0.3.3] - 2018-28-09
+### [0.3.4] - 2018-10-01
+#### Fixed
+- Missing lodash lib in prod [#20](https://github.com/CorpGlory/grafana-data-exporter/issues/20)
+
+### [0.3.3] - 2018-09-28
 #### Added
 - Integration with grafana-datasource-kit [#2](https://github.com/CorpGlory/grafana-data-exporter/issues/2)
   - InfluxDB support
