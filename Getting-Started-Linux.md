@@ -8,12 +8,9 @@ tar -zxvf grafana-data-exporter-0.3.3.tar.gz
 ```
 
 ## Running
+- Get a [Grafana API key](http://docs.grafana.org/http_api/auth/#create-api-token): `http://<your_grafana_url>/org/apikeys`, `viewer` role is fine.
 - `cd grafana-data-exporter-0.3.3`
-
-- Extract Grafana API key: `http://<your_grafana_url>/org/apikeys`. API key role requires only Viewer access.
-
-- Input your Grafana API key into `config.json` ([see example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/config-example.json))
-
-- `node dist/server`
+- Set your Grafana API key into `config.json` ([see example](https://github.com/CorpGlory/grafana-data-exporter/blob/master/config-example.json))
+- run `node dist/server`
 
 You can check status by visiting server host and port in browser (e.g. http://localhost:8000).
