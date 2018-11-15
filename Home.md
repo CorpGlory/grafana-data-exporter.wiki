@@ -4,7 +4,3 @@ Use [grafana-data-exporter-panel](https://github.com/CorpGlory/grafana-data-expo
 
 Visit [grafana-data-exporter-panel wiki](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki) for getting started guide.
 
-# Getting started
-
-* [Linux](https://github.com/CorpGlory/grafana-data-exporter/wiki/Getting-Started-Linux)
-* [Docker](https://github.com/CorpGlory/grafana-data-exporter/wiki/Getting-Started-Docker)
