@@ -24,5 +24,5 @@ docker run -d \
 -p 10000:8000 \
 -v /home/exporter/exported:/var/www/exported \
 -v /home/exporter/config.json:/var/www/config.json \
-grafana-data-exporter
+corpglory/grafana-data-exporter
 ```
